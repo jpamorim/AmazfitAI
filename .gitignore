@@ -1,0 +1,21 @@
+out/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/
+dist/
+.DS_Store
+# never commit credentials
+*.cookie
+secrets*
+.env
+.env.*
+!.env.example
+# local working notes and mockups, not published
+research/
+design/
+HANDOFF.md
+# generated from .env by watch/scripts/configure.mjs
+watch/app.json
+watch/app-side/config.js

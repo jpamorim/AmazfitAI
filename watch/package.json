@@ -1,0 +1,19 @@
+{
+  "name": "amazfitai-watch",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Zepp OS 1.0 app for the GTR 3: AI subscription usage",
+  "main": "app.js",
+  "scripts": {
+    "configure": "node scripts/configure.mjs",
+    "test": "node --test test/model.test.mjs",
+    "dev": "npm run configure && zeus dev",
+    "build": "npm run configure && zeus build",
+    "preview": "npm run configure && zeus preview -t gtr-3"
+  },
+  "devDependencies": {
+    "@zeppos/device-types": "^1.0.0",
+    "@zeppos/zeus-cli": "1.10.3"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,13 @@
+[project]
+name = "amazfitai-collector"
+version = "0.1.0"
+description = "Collects AI subscription usage (Claude, Codex, Gemini, Grok Bot) for the GTR 3 desk display"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["collector/tests"]
